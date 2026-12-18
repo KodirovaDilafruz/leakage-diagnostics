@@ -1,0 +1,63 @@
+{
+ "S1 — toza ma'lumot (nazorat)": {
+  "n": 1000,
+  "belgilar": 8,
+  "musbat_%": 35.3,
+  "AUC_asosiy": 0.7453,
+  "T1_daraxt_d4": 0.6516,
+  "T2_stump_d1": 0.5756,
+  "T3_permutatsiya": 0.4899,
+  "T3_sd": 0.0289,
+  "T5_takror_%": 0.0
+ },
+ "S2 — sirkulyar nishon": {
+  "n": 1000,
+  "belgilar": 8,
+  "musbat_%": 50.0,
+  "AUC_asosiy": 0.9998,
+  "T1_daraxt_d4": 0.997,
+  "T2_stump_d1": 0.998,
+  "T3_permutatsiya": 0.498,
+  "T3_sd": 0.0277,
+  "T5_takror_%": 0.0
+ },
+ "S3 — CV dan tashqarida belgi tanlash": {
+  "n": 300,
+  "belgilar": 308,
+  "musbat_%": 36.0,
+  "AUC_asosiy": 0.5934,
+  "T1_daraxt_d4": 0.5263,
+  "T2_stump_d1": 0.6162,
+  "T3_permutatsiya": 0.4945,
+  "T3_sd": 0.0483,
+  "T4_tashqarida": 0.7771,
+  "T4_ichida": 0.6085,
+  "T4_farq": 0.1687,
+  "T5_takror_%": 0.0
+ },
+ "S4 — takroriy yozuvlar": {
+  "n": 1000,
+  "belgilar": 8,
+  "musbat_%": 35.8,
+  "AUC_asosiy": 0.7798,
+  "T1_daraxt_d4": 0.741,
+  "T2_stump_d1": 0.6012,
+  "T3_permutatsiya": 0.4968,
+  "T3_sd": 0.0282,
+  "T5_takror_%": 26.2
+ },
+ "S5 — konsept siljishi (vaqt bo'yicha)": {
+  "n": 1200,
+  "belgilar": 8,
+  "musbat_%": 40.6,
+  "AUC_asosiy": 0.5927,
+  "T1_daraxt_d4": 0.5516,
+  "T2_stump_d1": 0.5569,
+  "T3_permutatsiya": 0.4899,
+  "T3_sd": 0.0258,
+  "T5_takror_%": 0.0,
+  "T6_tasodifiy": 0.6145,
+  "T6_vaqt": 0.3263,
+  "T6_farq": 0.2882
+ }
+}
